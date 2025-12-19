@@ -1,0 +1,60 @@
+<!-- <p>example works!</p>
+<h1>hello..{{name}}</h1>
+<h2>{{num}}</h2>
+<h2>100+20={{100+200}}</h2>
+<h2>sum:{{num+num}}</h2>
+<h2>length is:{{name.length}}</h2>
+<h2>{{name.toUpperCase()}}</h2>
+<br>
+<input type="text" value="Welcome">
+<br>
+<input type="text" [value]="names">
+<br>
+<h1 class="danger">Class Danger</h1>
+<br>
+<h1 class="success">{{names}}</h1>
+<br>
+<h1 [class]="dclass">{{names}}</h1>
+<br>
+{{buttonstatus}}
+<br>
+<button (click)="display1()">Click Me</button>
+<br>
+<input type="text" [(ngModel)]="msg">
+<br>
+<input type="text" [(ngModel)]="msg">
+<br>
+
+<button (click)="display2()">Click Me</button> -->
+<!-- <p *ngif="checkstatus">Condition is true</p>
+<p *ngif="!checkstatus">Condition is false</p>
+<br> -->
+
+<!-- <div *ngif="checkstatus; else d1">Hello</div>
+<ng-template #d1>
+    <p>Good Morning</p>
+</ng-template> -->
+
+<!-- <ng-template [ngIf]="checkstatus" [ngifelse]="d1">
+    hello
+</ng-template>
+<ng-template #d1>
+    <p>Hi</p>
+</ng-template> -->
+
+<!-- <ul>
+    <li *ngFor="let item of stlist">
+    {{item.id}},{{item.name}},{{item.mark}}
+    </li>
+</ul> -->
+<container-element [ngSwitch]="today">
+    <span *ngSwitchCase="0">Today is Sunday</span>
+    <span *ngSwitchCase="1">Today is Monday</span>
+    <span *ngSwitchCase="2">Today is Tuesday</span>
+    <span *ngSwitchCase="3">Today is Wednesday</span>
+    <span *ngSwitchCase="4">Today is Thursday</span>
+    <span *ngSwitchCase="5">Today is Friday</span>
+    <span *ngSwitchCase="6">Today is Saturday</span>
+</container-element>
+<p>Total: {{ amount | currency }}</p>
+<p>{{ today | date:'fullDate' | uppercase }}</p>
